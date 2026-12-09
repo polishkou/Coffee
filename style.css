@@ -1,0 +1,321 @@
+h1,
+h2,
+h3 {
+  text-align: center;
+  color: #6f4d43;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 0;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #ad9a82;
+}
+
+main {
+  flex: 1;
+
+}
+
+
+p {
+  line-height: 1;
+  padding-left: 10px;
+  text-align: justify;
+  padding-right: 10px;
+}
+
+#menu li a {
+  display: inline-block;
+  padding-top: 14px;
+  padding-bottom: 14px;
+  padding-left: 16px;
+  padding-right: 16px;
+  color: #bbaaa1;
+  text-decoration: none;
+  font-size: 30px;
+}
+
+#menu li {
+  display: inline-block;
+}
+
+#menu {
+  list-style-type: none;
+  background-color: #4b3832;
+  margin: 0px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+#presentation {
+  background-image: url("index-header-bg.jpg");
+  background-position: center;
+  background-size: cover;
+  padding-bottom: 200px;
+  padding-top: 200px;
+  margin: 0px;
+  text-align: center;
+  color: #fff7ce;
+  line-height: 2;
+  font-size: 600%;
+  font-family: fantasy;
+}
+
+#presentation p {
+  padding: 200px 0;
+  margin: 0px;
+  color: #f3f1e7;
+  line-height: 2;
+  font-size: 80%;
+  font-family: fantasy;
+
+}
+
+footer {
+  padding: 25px 0;
+  background: #423e3e;
+  color: #827164;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.bg_blue {
+  padding: 50px;
+  background: #ad9a82;
+}
+
+.white_wrapper {
+  padding: 20px;
+  border: 1px solid black;
+  width: 70%;
+  margin: 0px auto;
+  background-color: #ffffff;
+}
+
+table {
+  text-align: center;
+  border: #423e3e;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#tableMenu {
+  width: 100%;
+  margin: 0 auto;
+  table-layout: fixed;
+}
+
+textarea {
+  width: 500px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+input,
+label {
+  padding-top: 20px;
+  padding-bottom: 5px;
+  width: 550px;
+
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 25;
+}
+
+.save {
+  flex-direction: column;
+  align-items: center;
+  display: flex;
+
+}
+
+#Reg,
+#Author {
+  background-color: #6f4d43;
+  color: #ffffffcd;
+  width: 550px;
+  height: 45px;
+
+}
+
+#send,
+#reset {
+  background-color: #6f4d43;
+  color: #ffffffcd;
+  width: 500px;
+  height: 45px;
+}
+
+#H1 {
+  padding-top: 50px;
+  font-size: 50;
+}
+
+P {
+  font-size: 20;
+}
+
+.container {
+  padding: 0px;
+
+}
+
+.row div {
+  height: 300px;
+  width: 150px;
+}
+
+
+.col-sm {
+  padding: 0;
+}
+
+form input:hover {
+    background: #6f4d43;   /* кнопка светлеет при наведении */
+}
+
+form input:active {
+    background: #2e211c;   /* кнопка светлеет при наведении */
+}
+
+form input[type="text"]:focus {
+  outline: none;
+  border-color: #8a674d;
+}
+
+form input[type="checkbox"] {
+ accent-color: #4b3832; /* галочка в цвет сайта */
+}
+
+#menu li a:visited {
+    color: #bbaaa1;   /* посещённые пункты меню не «синенькие» */
+}
+
+#menu li:first-child { border-radius: 5px 0 0 5px; }  /* первый пункт */
+#menu li:last-child  { border-radius: 0 5px 5px 0; }  /* последний */
+#menu li:nth-child(2n) { background: #5a443c; }       /* каждый чётный — полоска */
+
+
+@media (max-width: 700px) {
+  #menu {
+    padding: 10px 0;
+  }
+
+  #menu li {
+    display: block;
+    text-align: center;
+  }
+
+  #menu li a {
+    display: block;
+    padding: 14px 16px;
+  }
+
+  #presentation p {
+    padding: 100px 10px;
+    font-size: 200%;
+  }
+
+  .bg_blue {
+    padding: 0px;
+    width: 100%;
+  }
+
+  .white_wrapper {
+    width: 100%;
+    padding: 1px;
+    min-height: auto;
+  }
+
+  table {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  td {
+    padding: 6px;
+  }
+
+  form button,
+  form input[type="submit"],
+  form input[type="button"],
+  form input[type="reset"] {
+    padding: 12px 20px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  textarea,
+  form input[type="text"],
+  form input[type="password"],
+  form textarea {
+    max-width: 100%;
+  }
+
+
+  input [type="submit"]:hover {
+    background: #6f4d43;
+  }
+
+  input[type="button"]:hover {
+    background: #6f4d43;
+  }
+
+  input[type="reset"]:hover {
+    background: #6f4d43;
+  }
+
+  a :visited {
+    color: #5e0505;
+  }
+
+  input[type="button"]:active {
+    background: #0b0401;
+  }
+
+  form input[type="text"]:focus,
+  form input[type="password"]:focus,
+  textarea:focus {
+    outline: none;
+    border-color: #8a674d;
+  }
+
+  #presentation p {
+    padding: 1px 0;
+    margin: 0px;
+    color: #f3f1e7;
+    line-height: 2;
+    font-size: 25%;
+    font-family: fantasy;
+    text-align: center;
+  }
+  .col-sm {
+    padding: 5;
+    width: 100;
+    margin-bottom: 24px;
+    display: contents;
+  }
+
+  .col-sm h2 {
+    margin-top: 10px;
+    font-size: 26px;
+  }
+}
